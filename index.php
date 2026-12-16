@@ -187,6 +187,7 @@ function formatCurrentTrackHtml($trackString) {
                     Your browser does not support the audio element.
                 </audio>
 
+                <div class="trr-mid-ad" aria-label="Advertisement">
                 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7092128557292662"
                      crossorigin="anonymous"></script>
                 <!-- TRR-Midpage-Chill -->
@@ -199,6 +200,7 @@ function formatCurrentTrackHtml($trackString) {
                 <script>
                      (adsbygoogle = window.adsbygoogle || []).push({});
                 </script>
+                </div>
                 
                 <div class="history-section">
                     <span class="history-label">Recently Played</span>

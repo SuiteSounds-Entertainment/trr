@@ -506,4 +506,15 @@ address {
             font-weight: normal;
             color: #aab6c5;               /* dimmer title */
         }
-    
+        .trr-mid-ad {
+          max-width: 728px;
+          margin: 16px auto;
+          padding: 10px 14px;
+          min-height: 0;
+          height: auto;
+          text-align: center;
+          border-radius: 12px;
+          background: rgba(255, 255, 255, 0.03);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+

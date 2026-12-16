@@ -187,6 +187,19 @@ function formatCurrentTrackHtml($trackString) {
                     Your browser does not support the audio element.
                 </audio>
 
+                <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7092128557292662"
+                     crossorigin="anonymous"></script>
+                <!-- TRR-Midpage-Chill -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-7092128557292662"
+                     data-ad-slot="8762707444"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                     (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+                
                 <div class="history-section">
                     <span class="history-label">Recently Played</span>
                     <ul id="song-history-list" class="history-list">

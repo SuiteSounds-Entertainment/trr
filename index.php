@@ -150,7 +150,7 @@
 
       <a href="https://americascountry.us" class="btn btn-secondary">
         <span class="btn-title">America's Country</span>
-        <span class="btn-sub">Today's Country &amp; Classics</span>
+        <span class="btn-sub">Three DECADES of Country</span>
       </a>
     </div>
   </main>
